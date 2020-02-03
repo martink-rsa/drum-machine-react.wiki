@@ -8,4 +8,4 @@
 
 ## Concept Art
 
-![Concept Art](https://user-images.githubusercontent.com/52622303/73690780-ca0e3e00-46d9-11ea-9bb7-0bb7b7943cc5.png)
+![Concept Art](https://user-images.githubusercontent.com/52622303/73691131-6fc1ad00-46da-11ea-8444-b8c41a2d7b83.png)
